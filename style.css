@@ -1,0 +1,24 @@
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: #ffffff;
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+}
+
+a {
+    text-decoration: none;
+    color: #3b82f6;
+}
